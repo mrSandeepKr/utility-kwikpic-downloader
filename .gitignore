@@ -1,0 +1,5 @@
+node_modules/
+downloads/
+chrome-data/
+centralTxtFile.txt
+.DS_Store
